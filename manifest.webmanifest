@@ -1,0 +1,19 @@
+{
+  "name": "Ôn Thi QLDA — Cuối Kỳ",
+  "short_name": "Ôn Thi QLDA",
+  "description": "Ứng dụng ôn thi cuối kỳ Quản Lý Dự Án: 304 câu lý thuyết, 16 dạng bài tập, đề thi 50 câu và 45 công thức.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF5FF",
+  "theme_color": "#7C3AED",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
